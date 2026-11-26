@@ -1,0 +1,8 @@
+[Unit]
+Description=Mumbai events watcher timer
+
+[Timer]
+OnCalendar=*-*-* 10,19:15:00 Asia/Kolkata
+
+[Install]
+WantedBy=timers.target

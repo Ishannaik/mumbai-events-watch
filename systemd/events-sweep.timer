@@ -1,0 +1,8 @@
+[Unit]
+Description=Weekly LLM + X sweep timer
+
+[Timer]
+OnCalendar=Sun *-*-* 11:30:00 Asia/Kolkata
+
+[Install]
+WantedBy=timers.target

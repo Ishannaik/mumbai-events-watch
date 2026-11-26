@@ -1,0 +1,9 @@
+[Unit]
+Description=Weekly improvement pass
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/mumbai-events-watch
+EnvironmentFile=%h/mumbai-events-watch/.env
+ExecStart=/usr/bin/python3 %h/mumbai-events-watch/events_improve.py
+TimeoutStartSec=3600

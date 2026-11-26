@@ -1,0 +1,9 @@
+[Unit]
+Description=Weekly LLM + X sweep
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/mumbai-events-watch
+EnvironmentFile=%h/mumbai-events-watch/.env
+ExecStart=/usr/bin/python3 %h/mumbai-events-watch/events_sweep.py
+TimeoutStartSec=3000
